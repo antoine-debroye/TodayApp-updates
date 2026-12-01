@@ -5,25 +5,25 @@
         <description>Today release feed</description>
         <language>en</language>
         <item>
-            <title>Version 1.2.4</title>
-            <pubDate>Tue, 01 Dec 2026 12:45:31 +0000</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+            <title>Version 1.2.5</title>
+            <pubDate>Tue, 01 Dec 2026 13:50:37 +0000</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-size: 13px; line-height: 1.45; color: #1b1b1b; margin: 4px 0;">
 <h3>What&#x27;s new</h3>
 <ul>
-<li>Made event rows and event cards clickable across their full width.</li>
-<li>Expanded hit targets for reminder rows, reminder chips, calendar previews and habit cards.</li>
-<li>Preserved separate completion, join and other embedded controls.</li>
+<li>Selected event rows and event cards now use the same highlight as selected tasks.</li>
+<li>Selected reminder rows keep the same highlight, including in Upcoming.</li>
+<li>Embedded join and other controls still behave independently.</li>
 </ul>
 </div>
 ]]></description>
-            <enclosure url="https://github.com/antoine-debroye/TodayApp-updates/releases/download/v1.2.4/Today-1.2.4.dmg"
-                       length="9413975"
+            <enclosure url="https://github.com/antoine-debroye/TodayApp-updates/releases/download/v1.2.5/Today-1.2.5.dmg"
+                       length="9417493"
                        type="application/x-apple-diskimage"
-                       sparkle:edSignature="M93LdrmfIGxEl9Ne55IO7KyZp1u9fB6+allBivfTCAS4MEYW6aiKtM0sQgKCHiDuGhJhnoyMTv8wtab2+P5BCg==" />
+                       sparkle:edSignature="N6ZwMLqxVUd6kfhTjTGdCd+Vb9Q9B4hyjf7AoONZuhX8k5J7fQE7nDV8AGdNds/Yrot/i11xvrnKbSYXYsGdDw==" />
         </item>
     </channel>
 </rss>
