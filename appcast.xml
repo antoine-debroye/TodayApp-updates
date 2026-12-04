@@ -5,28 +5,24 @@
         <description>Today release feed</description>
         <language>en</language>
         <item>
-            <title>Version 1.2.6</title>
-            <pubDate>Fri, 04 Dec 2026 00:32:24 +0000</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+            <title>Version 1.2.7</title>
+            <pubDate>Fri, 04 Dec 2026 10:07:15 +0000</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-size: 13px; line-height: 1.45; color: #1b1b1b; margin: 4px 0;">
 <h3>What&#x27;s new</h3>
 <ul>
-<li>Your planner data now lives in one shared Today folder that survives updates and reinstalls. On first launch, Today brings in your existing data and tells you once.</li>
-<li>An automatic backup is taken before every update.</li>
-<li>Apple and Google calendar connections stay connected after an update; if calendar access is removed, Today says so and links to System Settings.</li>
-<li>Closing the main window no longer quits Today: the menu bar panel and global shortcuts keep working, and menu commands reopen the window.</li>
-<li>Less flicker and faster clicks: the app redraws only what changed, and the cursor, date strip, calendar and task table no longer jump.</li>
-<li>Tasks and reminders look and work the same: one checkbox, the same right-click actions and priorities, and Quick Add can create either.</li>
+<li>On small screens and narrow windows, the sidebar steps aside while the inspector is open, so nothing is cut off at the window&#x27;s edges. It comes back when the inspector closes.</li>
+<li>Today&#x27;s summary chips scroll sideways when space is tight, so the task and reminder list always stays in view.</li>
 </ul>
 </div>
 ]]></description>
-            <enclosure url="https://github.com/antoine-debroye/TodayApp-updates/releases/download/v1.2.6/Today-1.2.6.dmg"
-                       length="6679356"
+            <enclosure url="https://github.com/antoine-debroye/TodayApp-updates/releases/download/v1.2.7/Today-1.2.7.dmg"
+                       length="6683192"
                        type="application/x-apple-diskimage"
-                       sparkle:edSignature="3Fom5eUgnJJRdXYdpM1UoJOgigWvUGnfSUknMwCGl176Vtb2nYH7UsMubnDJa/LkMm3Tfa/OONbkwW2dClBPBA==" />
+                       sparkle:edSignature="NGg4pUSAVwvSGJSKrQ7YGzCDwqqypVPRxi36jg1yR10hty5f3X/vCCElvH2qcIrJRsB52aKyobNKp1dp5blgBg==" />
         </item>
     </channel>
 </rss>
