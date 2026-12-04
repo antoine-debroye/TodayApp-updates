@@ -5,25 +5,28 @@
         <description>Today release feed</description>
         <language>en</language>
         <item>
-            <title>Version 1.2.5</title>
-            <pubDate>Tue, 01 Dec 2026 13:50:37 +0000</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+            <title>Version 1.2.6</title>
+            <pubDate>Fri, 04 Dec 2026 00:32:24 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <div style="font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif; font-size: 13px; line-height: 1.45; color: #1b1b1b; margin: 4px 0;">
 <h3>What&#x27;s new</h3>
 <ul>
-<li>Selected event rows and event cards now use the same highlight as selected tasks.</li>
-<li>Selected reminder rows keep the same highlight, including in Upcoming.</li>
-<li>Embedded join and other controls still behave independently.</li>
+<li>Your planner data now lives in one shared Today folder that survives updates and reinstalls. On first launch, Today brings in your existing data and tells you once.</li>
+<li>An automatic backup is taken before every update.</li>
+<li>Apple and Google calendar connections stay connected after an update; if calendar access is removed, Today says so and links to System Settings.</li>
+<li>Closing the main window no longer quits Today: the menu bar panel and global shortcuts keep working, and menu commands reopen the window.</li>
+<li>Less flicker and faster clicks: the app redraws only what changed, and the cursor, date strip, calendar and task table no longer jump.</li>
+<li>Tasks and reminders look and work the same: one checkbox, the same right-click actions and priorities, and Quick Add can create either.</li>
 </ul>
 </div>
 ]]></description>
-            <enclosure url="https://github.com/antoine-debroye/TodayApp-updates/releases/download/v1.2.5/Today-1.2.5.dmg"
-                       length="9417493"
+            <enclosure url="https://github.com/antoine-debroye/TodayApp-updates/releases/download/v1.2.6/Today-1.2.6.dmg"
+                       length="6679356"
                        type="application/x-apple-diskimage"
-                       sparkle:edSignature="N6ZwMLqxVUd6kfhTjTGdCd+Vb9Q9B4hyjf7AoONZuhX8k5J7fQE7nDV8AGdNds/Yrot/i11xvrnKbSYXYsGdDw==" />
+                       sparkle:edSignature="3Fom5eUgnJJRdXYdpM1UoJOgigWvUGnfSUknMwCGl176Vtb2nYH7UsMubnDJa/LkMm3Tfa/OONbkwW2dClBPBA==" />
         </item>
     </channel>
 </rss>
